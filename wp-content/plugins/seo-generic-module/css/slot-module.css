@@ -1,0 +1,22 @@
+.seo-slot-row {
+    display: flex;
+    gap: 70px;
+    margin-bottom: 80px;
+}
+.seo-slot-content {
+    flex: 1;
+}
+span.seo-slot-tag {
+    display: block;
+}
+.seo-slot-row.seo-slot-professional, .seo-slot-row.seo-slot-job {
+    flex-direction: row-reverse;
+}
+@media only screen and (max-width:767px) {
+    .seo-slot-row {
+        flex-wrap: wrap;
+    }
+    .seo-slot-image img {
+        width: 100%;
+    }
+}

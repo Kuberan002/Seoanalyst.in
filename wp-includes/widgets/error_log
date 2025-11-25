@@ -1,0 +1,28 @@
+[08-Sep-2025 22:11:49 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Widget" not found in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php on line 17
+[19-Sep-2025 10:07:08 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Widget" not found in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php on line 17
+[11-Oct-2025 07:46:38 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Widget" not found in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php on line 17
+[13-Oct-2025 14:17:21 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Widget" not found in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php on line 17
+[21-Oct-2025 04:50:04 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Widget" not found in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php on line 17
+[24-Oct-2025 06:59:15 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Widget" not found in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php on line 17
+[02-Nov-2025 11:36:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Widget" not found in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/tamiupgs/seoanalyst.in/wp-includes/widgets/class-wp-widget-block.php on line 17

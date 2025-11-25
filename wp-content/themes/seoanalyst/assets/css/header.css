@@ -1,0 +1,133 @@
+/* Default styles from your code */
+header {
+	background: linear-gradient(90deg, #0F68D2 0%, #1F2E9A 100%);
+	top:0;
+	position:fixed;
+}
+.header-wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.main-menu {
+	display: flex;
+	gap: 28px;
+}
+.site-logo a {
+    display: flex;
+    align-items: center;
+}
+.site-logo img {
+	width: 225px;
+	height: auto;
+}
+
+.menu-wrapper {
+    align-items:center;
+    display: flex;
+    justify-content: space-between;
+    width: 67%;
+}
+
+.sign-join-wrapper ul {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 20px;
+}
+.sign-join-wrapper ul a,
+.main-menu li a {
+	color: #fff;
+	font-size: 16px;
+}
+.sign-join-wrapper ul.dropdown-menu {
+    display: none;
+    position: absolute;
+    width: 120px;
+    bottom: revert-layer;
+    background: #fff;
+    box-shadow: 1px 1px 12px 0px #6a6a6a30;
+}
+.sign-join-wrapper ul.dropdown-menu a {
+    color: #2F2A2A;
+    padding: 10px;
+    display: block;
+}
+a.my-account-text {
+    position: relative;
+}
+a.my-account-text::before {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-left: 2px solid #fff;
+    border-bottom: 2px solid #fff;
+    transform: rotate(-45deg);
+    top: 2px;
+    right: -21px;
+}
+li.my-account.dropdown:hover ul.dropdown-menu {
+    display: block;
+}
+
+/* Mobile toggle */
+.mobile-toggle {
+	display: none;
+	flex-direction: column;
+	gap: 4px;
+	cursor: pointer;
+}
+.mobile-toggle span {
+	width: 25px;
+	height: 3px;
+	background: #fff;
+	margin:0;
+	display: block;
+}
+
+/* Responsive styles */
+@media (max-width: 1024px) {
+	.header-wrapper {
+		flex-wrap: wrap;
+	}
+	.mobile-toggle {
+		display: flex;
+	}
+	.menu-wrapper {
+        background: linear-gradient(90deg, #1F2E9A 0%, #0F68D2 100%);
+        box-shadow: 2px 2px 41px 0.1px #30313870;
+		display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 20px;
+        height: 100%;
+        left: -100%;
+        margin-top: 0;
+        position: fixed;
+        top: 0;
+        transition: all 0.5s linear 0.01s;
+        width: 80%;
+    }
+	.menu-wrapper.active {
+		left: 0px;
+        transition: all 0.5s linear 0.01s;
+	}
+    .menu-wrapper ul#menu-nav-menu {
+        flex-direction: column;
+        align-items: self-start;
+        gap: 20px;
+        padding: 20px;
+    }
+	.sign-join-wrapper {
+		width: 100%;
+        padding: 0 20px;
+	}
+    .sign-join-wrapper ul {
+        justify-content: start;
+        gap: 20px;
+    }
+    .menu-wrapper {
+        align-items: start;
+    }
+}

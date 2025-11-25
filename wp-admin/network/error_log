@@ -1,0 +1,3 @@
+[02-Sep-2025 19:34:43 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/tamiupgs/seoanalyst.in/wp-config.php on line 93
+[02-Sep-2025 19:34:43 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/tamiupgs/seoanalyst.in/wp-config.php on line 94
+[02-Sep-2025 19:34:43 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/tamiupgs/seoanalyst.in/wp-config.php on line 95

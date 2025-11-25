@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//seoanalyst.in/main-sitemap.xsl"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<url>
+		<loc>https://seoanalyst.in/news/</loc>
+		<lastmod>2025-11-13T07:19:21+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://seoanalyst.in/news/seo-news-of-the-month-november/</loc>
+		<lastmod>2025-11-13T07:19:21+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://seoanalyst.in/news/seo-news-of-the-month-september/</loc>
+		<lastmod>2025-10-31T20:41:51+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://seoanalyst.in/news/seo-news-of-the-month-october/</loc>
+		<lastmod>2025-10-31T20:41:02+00:00</lastmod>
+		<image:image>
+			<image:loc>https://seoanalyst.in/wp-content/uploads/2025/10/Google-Goldmine-Ranking-System-Algorithm-Leaks-Manikandan-N.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://seoanalyst.in/news/publishers-vs-google-ai-perplexity-updates/</loc>
+		<lastmod>2025-10-05T20:42:32+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://seoanalyst.in/news/google-kills-100-results-ai-overviews/</loc>
+		<lastmod>2025-10-05T20:42:29+00:00</lastmod>
+		<image:image>
+			<image:loc>https://seoanalyst.in/wp-content/uploads/2025/09/SEO-News-of-the-Week-Sep-15-to-21-2025.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://seoanalyst.in/news/seo-weekly-radar-spam-update-sge-ai-workflow-tools/</loc>
+		<lastmod>2025-10-05T20:39:07+00:00</lastmod>
+		<image:image>
+			<image:loc>https://seoanalyst.in/wp-content/uploads/2025/09/AI-SEO-News-Updates.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://seoanalyst.in/wp-content/uploads/2025/09/Content-SEO-News.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://seoanalyst.in/wp-content/uploads/2025/09/Emerging-AI-Tools-Updates.png</image:loc>
+		</image:image>
+	</url>
+</urlset>

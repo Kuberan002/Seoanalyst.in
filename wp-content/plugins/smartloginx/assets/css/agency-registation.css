@@ -1,0 +1,472 @@
+.agency-main-content .card-agency-wrapper {
+	padding: 50px 30px;
+}
+.reg-form-control.form-half-width {
+	text-align: left;
+}
+.registration-wrapper {
+	box-shadow: none;
+}
+.input-field::-webkit-input-placeholder {
+	font-size: 16px; /* Chrome, Safari, Edge */
+}
+.input-field:-ms-input-placeholder {
+	font-size: 16px; /* IE 10+ */
+}
+.input-field::-moz-placeholder {
+	font-size: 16px; /* Firefox 19+ */
+}
+.input-field:-moz-placeholder {
+	font-size: 16px; /* Firefox 4 - 18 */
+}
+.select2-results__option--selectable {
+    cursor: pointer;
+    font-size: 14px;
+}
+.step-title {
+	text-align: left;
+	margin-bottom: 30px;
+}
+.reg_form-wrapper.team-member-block {
+    margin-bottom: 50px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 50px;
+}
+.reg_form-wrapper {
+   justify-content: space-between;
+}
+.close-popup {
+    position: absolute;
+    top: -35px;
+    right: -35px;
+    cursor: pointer;
+    font-size: 30px;
+    color: #fff;
+}
+.center-align {
+    justify-content: center;
+}
+.checkbox-tags label {
+	display: inline-block;
+	background: #f5f5f5;
+	border: 1px solid #ddd;
+	border-radius: 20px;
+	padding: 6px 12px;
+	margin: 5px;
+	cursor: pointer;
+	transition: all 0.2s;
+}
+
+.checkbox-tags input {
+	display: none;
+}
+.checkbox-tags input:checked + span,
+.checkbox-tags input:checked ~ label {
+	background: #0073aa;
+	color: #fff;
+	border-color: #0073aa;
+}
+.form-submit-action {
+    width: max-content;
+    display: flex;
+    gap: 20px;
+}
+.action-btn {
+    justify-content: center;
+    min-width:180px;
+}
+.step-progress-bard {
+	background: #FFE8D7;
+	border-radius: 10px;
+	display: flex;
+	height: 10px;
+	width: 100%;
+	margin-top: 25px;
+	margin-bottom: 30px;
+}
+.step-progress-fill {
+	background: linear-gradient(90deg, #F79444 0%, #FF5C37 100%);
+	border-radius: 10px;
+	display: block;
+	width: 0;
+}
+.d-flex {
+	display: flex;
+	gap: 10px;
+}
+.reg-form-control label.inner-column {
+	border: 1px solid #9EAAC5;
+	height: 36px;
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	width:47%;
+}
+.reg-form-control label.inner-column {
+	border: 1px solid #9EAAC5;
+	height: 36px;
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	border-radius: 5px;
+}
+.input-field.error {
+	border-color: red;
+}
+
+.price-range .range-slider {
+	width: 300px;
+	text-align: center;
+	position: relative;
+}
+.rangeValues {
+	display: block;
+}
+input[type=range] {
+	-webkit-appearance: none;
+	border: 1px solid white;
+	width: 300px;
+	position: absolute;
+	left: 0;
+}
+
+input[type=range]::-webkit-slider-runnable-track {
+	width: 300px;
+	height: 5px;
+	background: #ddd;
+	border: none;
+	border-radius: 3px;
+}
+
+input[type=range]::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	border: none;
+	height: 16px;
+	width: 16px;
+	border-radius: 50%;
+	background: #21c1ff;
+	margin-top: -4px;
+	cursor: pointer;
+	position: relative;
+	z-index: 1;
+}
+
+input[type=range]:focus {
+	outline: none;
+}
+
+input[type=range]:focus::-webkit-slider-runnable-track {
+	background: #ccc;
+}
+
+input[type=range]::-moz-range-track {
+	width: 300px;
+	height: 5px;
+	background: #ddd;
+	border: none;
+	border-radius: 3px;
+}
+.radio-group {
+    justify-content: space-between;
+}
+.reg-form-control span.select2.select2-container.select2-container--default {
+    flex: 1;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 8px;
+}
+.reg-form-control span.selection {
+    margin: 0 !important;
+}
+.select2-container--default .select2-selection--multiple .select2-selection__choice__display {
+    margin: 0;
+}
+.reg-form-control .input-field.error ~ span.select2.select2-container.select2-container--default, .reg-form-control .input-field.error ~ span.select2.select2-container.select2-container--default span.select2-selection.select2-selection--multiple {
+    border-color: red;
+}
+.reg-form-control .input-field.error ~ span.select2.select2-container.select2-container--default {
+    border-color: transparent;
+}
+span.required-star {
+    display: inline;
+}
+.select2-container--default .select2-selection--multiple {
+        margin: 0;
+}
+.select2-container--default .select2-selection--single {
+    padding: 8px;
+    border: none;
+     margin: 0;
+}
+.select2-container--default .select2-selection--single .select2-selection__placeholder {
+    color: inherit;
+}
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    color: #2F2A2A;
+    line-height: 20px;
+}
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 26px;
+    position: absolute;
+    top: 5px;
+    right: 1px;
+    width: 20px;
+    margin: 0;
+}
+input[type=range]::-moz-range-thumb {
+	border: none;
+	height: 16px;
+	width: 16px;
+	border-radius: 50%;
+	background: #21c1ff;
+}
+
+
+/*hide the outline behind the border*/
+
+input[type=range]:-moz-focusring {
+	outline: 1px solid white;
+	outline-offset: -1px;
+}
+
+input[type=range]::-ms-track {
+	width: 300px;
+	height: 5px;
+	background: transparent;
+	border-color: transparent;
+	border-width: 6px 0;
+	color: transparent;
+	z-index: -4;
+}
+
+input[type=range]::-ms-fill-lower {
+	background: #777;
+	border-radius: 10px;
+}
+
+input[type=range]::-ms-fill-upper {
+	background: #ddd;
+	border-radius: 10px;
+}
+
+input[type=range]::-ms-thumb {
+	border: none;
+	height: 16px;
+	width: 16px;
+	border-radius: 50%;
+	background: #21c1ff;
+}
+
+input[type=range]:focus::-ms-fill-lower {
+	background: #888;
+}
+
+input[type=range]:focus::-ms-fill-upper {
+	background: #ccc;
+}
+/* kaveri css start */
+.team-member {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+/* preview cards css start */
+.agent_preview_card, .agent_prev_logo.agent_prev_row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; /* pushes left and right apart */
+    align-items: center;            /* vertically center them */
+    width: 100%;
+}
+.agent_prev_logo {
+    flex: 0 0 auto; /* keeps logo on left */
+}
+
+.agent_prev_badges {
+    flex: 0 0 auto; /* keeps badges on right */
+    text-align: right;
+}ul.agent_badg_list {
+    display: flex;
+    gap: 20px;
+}.agent_budget, .agent_team_siz {
+    border: 1px solid #ccc;
+	border-radius: 8px;
+    font-size: 12px;
+    overflow: hidden;
+}.agent_budget_title, .agent_team_title {
+    background: blue;
+    color: #fff;
+    font-size: 12px;
+    text-align: center;
+    padding: 6px 12px;
+}.agent_budget_priz, .agent_team_count  {
+    font-size: 12px;
+    padding: 6px 16px;
+    font-weight: 500;
+}.agent_preview_card {
+    width: 65%;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 8px;
+}.agent_prev_logo.agent_prev_row {
+    width: 100%;
+}
+.agent_info_prev {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+	text-align: left;
+    margin-top: 32px;
+}.agent_info_data h3, .agent_info_data p {
+    margin-bottom: 8px;
+}
+.agent_info_data h3{
+   font-size: 24px;
+} .agent_info_data p {
+	font-size: 18px;
+ }
+ p.prev_info_testi{
+	font-size: 14px;
+ }
+ .prev_info_loc {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 1px 13px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    text-align: center;
+    line-height: 1.5;
+}.prev_info_rating {
+    padding-top: 12px;
+    font-size: 16px;
+    color: #000;
+}
+.uploaded-file img {
+    width: 50px;
+    top: 1px;
+}
+.checkbox-wrapper {
+	display: flex;
+	align-items: center;
+	font-family: Arial, sans-serif;
+	font-size: 16px;
+	gap: 8px;
+    margin-top: 28px;
+  }
+
+  .checkbox-wrapper input[type="checkbox"] {
+	width: 18px;
+	height: 18px;
+	accent-color: #007bff; /* Blue checkmark */
+	cursor: pointer;
+  }
+
+  .checkbox-wrapper label {
+	cursor: pointer;
+  }
+
+  .checkbox-wrapper a {
+	color: black;
+	text-decoration: underline;
+  }
+.team-photos img {
+    width: 50px;
+    border: 1px solid #ccc;
+}
+.team-photos {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+}
+.reg-form-control {
+    text-align: left;
+}
+/* preview cards css end */
+
+/* kaveri css end */
+.copy-link.link-copied {
+    background: green;
+    color: #fff;
+}
+.reg-form-control span.tagify__input {
+    margin: 0;
+}
+tag.tagify__tag {
+    margin: 0 !important;
+    margin-right: 4px !important;
+}
+.tagify__tag>div {
+    padding: 0px 10px;
+}
+span.dropdown-wrapper {
+    margin: 0;
+}
+.keyword-tag {
+    display: inline-block;
+    background: #0073aa;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 3px;
+    margin: 2px;
+    font-size: 14px;
+}
+.keyword-tag .remove-keyword {
+    margin-left: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.tag-input-wrapper input {
+    border: 1px solid #ccc;
+    padding: 5px;
+    width: 100%;
+    min-height: 40px;
+    font-size: 14px;
+}
+.reg-form-control .input-field.error ~ span.select2.select2-container.select2-container--default {
+    border-color: red;
+}
+
+@media only screen and (max-width:1024px) {
+     .card-agency-wrapper  .reg-form-control.form-half-width {
+        width: 100%;
+    }
+    .card-agency-wrapper .registration-wrapper {
+        display: block;
+    }
+    .agency-main-content .card-agency-wrapper {
+        padding: 50px 0px;
+    }
+    .form-actions {
+        flex-wrap: wrap;
+    }
+    .step-indicator {
+        margin-bottom: 20px;
+    }
+    .reg-form-control {
+        width: 100%;
+    }
+    .agent_preview_card {
+        width: 100%;
+    }
+    .checkbox-wrapper {
+        text-align: left;
+    }
+}
+
+.agency-main-content{
+    margin-top:70px;
+}
+.agent_prev_logo_fallback {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    background: linear-gradient(90deg, #0F68D2 0%, #1F2E9A 100%);
+    color: #fff;
+    border-radius: 100%;
+}

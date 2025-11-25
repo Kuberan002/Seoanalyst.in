@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /faq_city-sitemap.xml

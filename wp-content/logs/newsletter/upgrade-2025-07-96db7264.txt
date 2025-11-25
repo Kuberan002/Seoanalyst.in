@@ -1,0 +1,38 @@
+20-07-2025 09:58:57 - INFO  - 8.9.2 - 36.8 MB/1 GB - admin > Start upgrade from 0.0.0
+20-07-2025 09:58:57 - INFO  - 8.9.2 - 37.2 MB/1 GB - admin > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+20-07-2025 09:58:57 - INFO  - 8.9.2 - 37.2 MB/1 GB - admin > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+20-07-2025 09:58:57 - INFO  - 8.9.2 - 37.2 MB/1 GB - admin > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+20-07-2025 09:58:57 - INFO  - 8.9.2 - 37.2 MB/1 GB - admin > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+20-07-2025 09:58:57 - INFO  - 8.9.2 - 37.2 MB/1 GB - admin > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+20-07-2025 09:58:57 - INFO  - 8.9.2 - 37.2 MB/1 GB - admin > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+20-07-2025 09:58:57 - INFO  - 8.9.2 - 37.2 MB/1 GB - admin > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+20-07-2025 09:58:57 - INFO  - 8.9.2 - 37.2 MB/1 GB - admin > Backing up options of 0.0.0
+20-07-2025 09:58:57 - INFO  - 8.9.2 - 37.2 MB/1 GB - admin > End

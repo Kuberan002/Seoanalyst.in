@@ -1,0 +1,152 @@
+/*
+Theme Name: SeoAnalyst Theme
+Theme URI: https://seoanalyst.in/
+Author: Siva
+Author URI: https://seoanalyst.in/
+Description: This theme purpose to use only for seo analyst.
+Version: 1.0
+Text Domain: Seoanalyst
+*/
+
+.news-hero {
+    background: linear-gradient(90deg, #1d4ed8, #0ea5e9);
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 0 0 20px 20px;
+    padding-top: 112px;
+}.news-list {
+       display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap:20px;
+ 
+}article.news-item {
+  
+    padding: 12px;
+}.newscover {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}.news_data_box {
+    padding: 0px 24px 24px 24px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}.news_data_box .news-excerpt {
+    padding-bottom: 16px;
+    font-size: 16px;
+}.news-featured-image a img {
+    width: 100%;
+    height: auto;
+}.news_data_box h2 {
+    font-size: 24px;
+    margin-bottom: 4px;
+    color: #1F2E9A;
+}.news_data_box h2 a {
+    font-size: 24px;
+    color: #1F2E9A;
+}.news-meta, .news-meta span {
+    font-size: 14px;
+    padding-bottom: 8px;
+    color: #1F2E9A;
+}a.read-more.btn-primary {
+    border-radius: 4px;
+}.news-featured-image {
+    height: 200px;
+    overflow: hidden;
+    width: 100%;
+}
+
+/* Tablet view (max-width: 992px) → 2 columns */
+@media (max-width: 992px) {
+  .news-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile view (max-width: 600px) → 1 column */
+@media (max-width: 600px) {
+  .news-list {
+    grid-template-columns: 1fr;
+  }
+}
+img.placeholder_img {
+    filter: grayscale(1);
+}
+
+
+
+.news_single_row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px; /* spacing between left and right boxes */
+}
+
+.news_left_box {
+  width: 70%;
+}
+
+.news_right_box {
+  width: 30%;
+}
+
+/* 📱 Tablet & Mobile view */
+@media (max-width: 992px) {
+  .news_single_row {
+    flex-direction: column; /* stack vertically */
+  }
+
+  .news_left_box,
+  .news_right_box {
+    width: 100%;
+  }
+}
+.news_right_box {
+    padding: 20px;
+    background: linear-gradient(to bottom, #f1f3f5, #dee2e6);
+    border-radius: 8px;
+}
+ul.news-relatedlist li a:hover {
+    background-color: #f1f1f1;
+}
+
+ul.news-relatedlist li a{
+    display: block;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #555;
+    transition: background-color 0.2s 
+ease-in-out;
+}
+/* Apply only for desktops (width 992px and above) */
+@media (min-width: 992px) {
+    .news_right_box {
+        position: sticky;
+        top: 100px;
+    }
+}
+@media (max-width: 992px) {
+.news-hero h1 {
+    font-size: 32px;
+}
+}
+
+.single-news .news_left_box a {
+    color: #1F2E9A;
+    position: relative;
+}.single-news .news_left_box a:hover:before {
+    transition: 0.5s 
+ease all;
+    width: 100%;
+}.single-news .news_left_box a:before {
+    position: absolute;
+    content: "";
+    left: 0px;
+    bottom: 0px;
+    height: 1px;
+    width: 0px;
+    background: #F17216;
+}

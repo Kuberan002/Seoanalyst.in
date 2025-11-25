@@ -1,0 +1,26 @@
+.why-choose-us {
+    display: flex;
+    gap: 10px;
+}
+.grid-view {
+    padding: 20px;
+    width: 26%;
+}
+.why-choose-us h2 {
+    width: 300px;
+}
+.grid-view h5 {
+    margin: 16px 0;
+}
+.grid-view:hover {
+    background: linear-gradient(45deg, #ffffff 0%, #ffffff 25%, #fafafa 50%, #ffffff 75%, #ffffff 100%);
+}
+
+@media only screen and (max-width:767px) {
+    .why-choose-us {
+        flex-wrap: wrap;
+    }
+    .why-choose-us .grid-view {
+        width: 100%;
+    }
+}
